@@ -1,0 +1,14 @@
+{
+  "name": "quickomnipost",
+  "owner": { "name": "QuickOmniPost", "url": "https://quickomnipost.com" },
+  "metadata": { "description": "Official QuickOmniPost plugins for Claude" },
+  "plugins": [
+    {
+      "name": "quickomnipost",
+      "source": "./",
+      "description": "Publish videos to Instagram, TikTok and YouTube from Claude via QuickOmniPost.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
