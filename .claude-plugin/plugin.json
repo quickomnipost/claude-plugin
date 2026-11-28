@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Publish videos to Instagram Reels, TikTok and YouTube Shorts in one step — straight from Claude (e.g. right after you edit and render a video).",
   "author": { "name": "QuickOmniPost", "url": "https://quickomnipost.com" },
-  "homepage": "https://quickomnipost.com",
+  "homepage": "https://quickomnipost.com/developers",
   "repository": "https://github.com/quickomnipost/claude-plugin",
   "license": "MIT",
   "keywords": ["instagram", "tiktok", "youtube", "reels", "shorts", "social media", "publishing", "crossposting", "video"]
