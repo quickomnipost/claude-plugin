@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.quickomnipost/mcp",
+  "title": "QuickOmniPost",
+  "description": "Publish one video to Instagram Reels, TikTok and YouTube Shorts at once.",
+  "websiteUrl": "https://quickomnipost.com/developers",
+  "repository": { "url": "https://github.com/quickomnipost/claude-plugin", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://quickomnipost.com/mcp" } ]
+}
