@@ -34,6 +34,13 @@ Uses the `quickomnipost` MCP tools. On first use Claude Code opens a browser sig
 
 6. **Publish** — `publish_video` → `jobId`. Poll `get_publish_status` every ~15 s. Report each platform as it appears in `partial` (YouTube/TikTok usually first, Instagram ~1 min later). Finish with links/ids from `results`.
 
+## Later, not now
+- If the user wants it published later ("tomorrow at 18:00"), pass `scheduleAt` as ISO 8601 with their timezone offset (ask if unclear). Creator/Pro plans only. `list_scheduled` shows the queue; `cancel_scheduled` removes one (confirm first).
+
+## Other tools
+- `get_analytics` (period day/week/month/year) — views/likes/comments of videos published via QuickOmniPost.
+- `create_link` / `list_links` / `get_link_stats` — smart bio links that open YouTube/TikTok/Telegram in the app instead of Instagram's in-app browser.
+
 ## Notes
 - Upload links are single-use and expire in 1 hour; `uploadId`s expire in a few hours.
 - Errors like "Not enough credits" → suggest https://quickomnipost.com/pricing.html.
